@@ -1,2 +1,2 @@
-# Practicas-python
-Hecho para documentar practicas en Python
+# Practicas
+Hecho para documentar practicas
